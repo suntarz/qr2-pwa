@@ -1,0 +1,28 @@
+{
+  "name": "สมาชิก QR Code 2",
+  "short_name": "QR Code 2",
+  "description": "แอปพลิเคชันสำหรับแสดง QR Code 2 เพื่อใช้งาน Kiosk",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#2a2a2a",
+  "theme_color": "#2a2a2a",
+  "orientation": "portrait",
+  "scope": "./",
+  "icons": [
+    {
+      "src": "icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable any"
+    }
+  ],
+  "categories": ["utilities", "productivity"],
+  "lang": "th",
+  "dir": "ltr"
+}
